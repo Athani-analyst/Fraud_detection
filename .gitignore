@@ -1,0 +1,9 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+fraud
+__pycache__
+provider-fraud
+setup.py
+streamlit.py
+John_Doe_Submission.csv
+provider-fraud.zip
